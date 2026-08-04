@@ -17,7 +17,9 @@ Design of the product-based data cleansing pipeline.
 
 ## 4 - Key Feature (if it needs):
   * Automated Column Sanitization: Standardizes arbitrary dynamic column names to clean, Pythonic naming conventions.
+    
   * Robust Type Enforcement: Dynamically verifies column existence before casting to prevent pipeline failures (`KeyError`).
+    
   * Data Quality Checks: Scans and reports missing value distributions prior to cleansing operations.
 
 ## 5 - Usage:
@@ -38,7 +40,9 @@ for col in numeric_cols:
 
 ## 6 - System Design Philosophy:
   *Defensive Programming: Always check column existence in DataFrames before applying transformations to maintain pipeline stability.
+  
   *Clean Code & Reproducibility: Clean headers and standardized data types build a reliable foundation for downstream machine learning and analytical tasks.
+  
   *Data Integrity: Handle non-numeric outliers and invalid characters gracefully without corrupting structural integrity.
 
 ## 7 - Installation:
