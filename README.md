@@ -1,4 +1,4 @@
-# AkademiQ_DataScience
+# AkademiQ_DataScience_01
 
 ## 1 - Project Overview:
 Design of the product-based data cleansing pipeline.
